@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Отпустить бывшего. Метод NOSTOS, Александр Терентиус</title>
+<meta name="description" content="Если расставание давно позади, а боль не отпускает. Бесплатная диагностика онлайн, 40 минут.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..700&family=Onest:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef1f6;--white:#fff;--ink:#171c3a;--mut:#555d7d;--line:#d5dae8;--live:#e0366b;--calm:#2f56d6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.6 Onest,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,blockquote{font-family:Literata,Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,66px)}h2{font-size:clamp(28px,4vw,46px);margin-bottom:28px}h3{font-size:23px;margin-bottom:8px}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+a{color:var(--calm)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;font-weight:600}
+.top a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:40px;border:0;background:var(--ink);color:#fff;font:600 17px Onest,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--calm);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:32px 0 72px}
+.hero p{margin:22px 0 28px;color:var(--mut);max-width:32em}
+.stage{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
+.key{position:absolute;inset:27%;border-radius:50%;border:0;cursor:pointer;color:#fff;font:500 clamp(17px,2.4vw,22px)/1.2 Literata,serif;background:var(--live);box-shadow:0 14px 0 #a81f4b,0 30px 50px -12px #e0366b80;transition:transform .12s,box-shadow .12s,background .6s}
+.key:active{transform:translateY(10px);box-shadow:0 4px 0 #a81f4b}
+.calm .key{background:var(--calm);box-shadow:0 14px 0 #1e3a99,0 30px 50px -12px #2f56d680}
+.ring{position:absolute;inset:27%;border-radius:50%;border:2px solid var(--live);opacity:0;pointer-events:none}
+.ring.go{animation:r .9s ease-out}
+@keyframes r{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.85)}}
+.tr{position:absolute;padding:8px 14px;background:var(--white);border:1px solid var(--line);border-radius:30px;font-size:15px;white-space:nowrap;transition:transform .35s cubic-bezier(.2,1.6,.4,1),border-color .35s,color .35s}
+.tr.hit{transform:scale(1.14);border-color:var(--live);color:var(--live)}
+.calm .tr.hit{border-color:var(--calm);color:var(--calm);transform:none}
+.say{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font-size:15px;color:var(--mut);min-height:1.6em}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.row p{color:var(--mut)}
+.white{background:var(--white)}
+.after{columns:2;column-gap:48px;list-style:none}
+.after li{break-inside:avoid;margin-bottom:22px;padding-left:22px;position:relative}
+.after li:before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--calm)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.price{font:600 34px Literata,serif;margin-top:16px}
+.q{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+blockquote{background:var(--paper);border-radius:22px 22px 22px 4px;padding:22px;font-size:19px;line-height:1.45;letter-spacing:0}
+form{display:grid;gap:12px;max-width:480px}
+input,textarea{width:100%;font:400 17px Onest,sans-serif;color:var(--ink);padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--white)}
+.hp{position:absolute;left:-9999px}
+.small{font-size:14.5px;color:var(--mut)}
+footer{padding:32px 0 48px;border-top:1px solid var(--line)}
+@media(max-width:800px){.hero,.row,.two,.q{grid-template-columns:1fr}.after{columns:1}section{padding:52px 0}.row{gap:6px}.tr{font-size:13px;padding:6px 10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="w">
+  <header class="top"><span>Александр Терентиус</span><a href="#zapis">Записаться</a></header>
+  <div class="hero">
+    <div>
+      <h1>Он ушёл. А кнопка внутри осталась</h1>
+      <p>Фотография, песня в такси, дата в календаре, и всё включается снова. Метод NOSTOS работает не с памятью о нём, а с тем, что заставляет её болеть.</p>
+      <a class="btn" href="#zapis">Бесплатная диагностика, 40 минут</a>
+    </div>
+    <div class="stage" id="stage">
+      <i class="ring" id="ring"></i>
+      <span class="tr" style="left:2%;top:12%">фотография</span>
+      <span class="tr" style="right:0;top:20%">песня в такси</span>
+      <span class="tr" style="left:0;bottom:22%">дата в календаре</span>
+      <span class="tr" style="right:2%;bottom:13%">новость от знакомых</span>
+      <button class="key" id="key" type="button">нажать</button>
+      <p class="say" id="say" aria-live="polite">Нажмите и посмотрите, что на неё жмёт</p>
+    </div>
+  </div>
+</div>
+
+<section class="white"><div class="w">
+  <h2>Четыре совета, которые вы уже слышали</h2>
+  <div class="rows">
+    <div class="row"><h3>«Время лечит»</h3><p>Год прошёл, два прошло. Время не лечит: оно учит жить с болью.</p></div>
+    <div class="row"><h3>«Займись собой, отвлекись»</h3><p>Спорт, работа и поездки занимают день. А держит то, что включается в тишине.</p></div>
+    <div class="row"><h3>«Найди другого»</h3><p>Пока внутри работает «меня не выбирают», следующий попадает в ту же историю.</p></div>
+    <div class="row"><h3>«Просто отпусти»</h3><p>Никто не объяснил, как именно. Воля управляет поведением, а держит не поведение.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Что меняется после работы</h2>
+  <ul class="after">
+    <li>Вспоминаете его без укола в груди. Всё помните, но больше не режет.</li>
+    <li>Мысли приходят и уходят, а не крутятся по кругу.</li>
+    <li>Уходит приговор «я не нужна» и «со мной что-то не так».</li>
+    <li>Энергия возвращается в работу, тело и отложенные планы.</li>
+    <li>Появляются спокойствие и внутренняя опора.</li>
+    <li>Новые отношения строятся уже иначе.</li>
+  </ul>
+</div></section>
+
+<section><div class="w">
+  <h2>Как начать</h2>
+  <div class="card" style="margin-bottom:22px"><h3>Диагностика</h3><p>Сорок минут онлайн. Находим конкретное убеждение, которое держит, и говорим, сколько встреч нужно именно вам. После разговора остаётся короткое резюме.</p><p class="price">Бесплатно</p></div>
+  <div class="two">
+    <div class="card"><h3>Пакет работы</h3><p>Что должно измениться, фиксируется в договоре до начала.</p><p class="price">50 000 ₽</p></div>
+    <div class="card"><h3>Расширенный пакет</h3><p>Состав и срок обсуждаем после диагностики.</p><p class="price">150 000 ₽</p></div>
+  </div>
+</div></section>
+
+<section class="white"><div class="w">
+  <h2>Что пишут в тот же вечер</h2>
+  <div class="q">
+    <blockquote>«Последние 5 месяцев я ругалась матом на своего бывшего в своей голове, но сегодня такого не было».</blockquote>
+    <blockquote>«Больная привязанность наконец закончилась».</blockquote>
+    <blockquote>«Чувствую себя лёгкой, намного энергичнее, полной жизни».</blockquote>
+  </div>
+</div></section>
+
+<section><div class="w two">
+  <div>
+    <h2>Я прошёл этот путь сам</h2>
+    <p>В детстве пережил развод родителей, до брака прошёл через тяжёлое расставание. Провёл больше 500 сессий. Десять лет в браке, у меня жена и дочка.</p>
+    <p style="margin-top:14px">Метод называется NOSTOS: от греческого «возвращение домой». Убираем боль, а возвращение к себе остаётся.</p>
+    <p style="margin-top:22px"><a href="https://t.me/ATerentiusBot">Открыть бота и получить гайд</a></p>
+  </div>
+  <div id="zapis">
+    <h2>Записаться</h2>
+    <form id="f">
+      <input name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
+      <input name="contact" placeholder="Телефон или ник в Telegram" aria-label="Телефон или ник в Telegram" required>
+      <textarea name="message" rows="3" placeholder="Что сейчас беспокоит (по желанию)" aria-label="Что сейчас беспокоит"></textarea>
+      <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn">Отправить заявку</button>
+      <p class="small" id="st" aria-live="polite">Нажимая кнопку, вы соглашаетесь на обработку указанных данных для связи с вами.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="w small">Александр Терентиус, метод NOSTOS. <a href="https://t.me/A_Terentius">Написать в Telegram</a></div></footer>
+<script>
+const LEAD_ENDPOINT='https://lead-relay.leestygpt.workers.dev/lead/ECV3B6GJ6U';
+const $=id=>document.getElementById(id),tr=[...document.querySelectorAll('.tr')];
+let n=0;
+$('key').onclick=()=>{
+  const calm=n>=4;
+  $('stage').classList.toggle('calm',calm);
+  tr.forEach(t=>t.classList.remove('hit'));
+  tr[n%4].classList.add('hit');
+  $('ring').classList.remove('go');void $('ring').offsetWidth;if(!calm)$('ring').classList.add('go');
+  $('say').textContent=calm?'Нажимать можно сколько угодно: больше не бьёт':'Снова бьёт: '+tr[n%4].textContent;
+  $('key').textContent=calm?'тихо':'ещё раз';
+  n=(n+1)%7;
+};
+$('f').onsubmit=async e=>{
+  e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;$('st').textContent='Отправляем…';
+  try{const r=await fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});
+    if(!r.ok)throw 0;e.target.reset();$('st').textContent='Заявка отправлена.';}
+  catch(_){$('st').innerHTML='Не отправилось. Напишите в <a href="https://t.me/A_Terentius">Telegram</a>.';}
+  b.disabled=false;
+};
+</script>
+</body>
+</html>
