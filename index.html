@@ -19,12 +19,12 @@ section{padding:72px 0}
 a{color:var(--calm)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;font-weight:600}
 .top a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:40px;border:0;background:var(--ink);color:#fff;font:600 17px Onest,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:40px;border:0;background:var(--ink);color:#fff;font:600 17px Onest,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:transform .2s}
 .btn:active{transform:scale(.97)}
 :focus-visible{outline:3px solid var(--calm);outline-offset:3px}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:32px 0 72px}
 .hero p{margin:22px 0 28px;color:var(--mut);max-width:32em}
-.stage{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
+.stage{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto 52px}
 .key{position:absolute;inset:27%;border-radius:50%;border:0;cursor:pointer;color:#fff;font:500 clamp(17px,2.4vw,22px)/1.2 Literata,serif;background:var(--live);box-shadow:0 14px 0 #a81f4b,0 30px 50px -12px #e0366b80;transition:transform .12s,box-shadow .12s,background .6s}
 .key:active{transform:translateY(10px);box-shadow:0 4px 0 #a81f4b}
 .calm .key{background:var(--calm);box-shadow:0 14px 0 #1e3a99,0 30px 50px -12px #2f56d680}
@@ -34,7 +34,7 @@ a{color:var(--calm)}
 .tr{position:absolute;padding:8px 14px;background:var(--white);border:1px solid var(--line);border-radius:30px;font-size:15px;white-space:nowrap;transition:transform .35s cubic-bezier(.2,1.6,.4,1),border-color .35s,color .35s}
 .tr.hit{transform:scale(1.14);border-color:var(--live);color:var(--live)}
 .calm .tr.hit{border-color:var(--calm);color:var(--calm);transform:none}
-.say{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font-size:15px;color:var(--mut);min-height:1.6em}
+.say{position:absolute;left:0;right:0;bottom:-48px;text-align:center;font-size:15px;color:var(--mut);min-height:1.6em}
 .rows{border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
 .row p{color:var(--mut)}
@@ -63,7 +63,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--line)}
     <div>
       <h1>Он ушёл. А кнопка внутри осталась</h1>
       <p>Фотография, песня в такси, дата в календаре, и всё включается снова. Метод NOSTOS работает не с памятью о нём, а с тем, что заставляет её болеть.</p>
-      <a class="btn" href="#zapis">Бесплатная диагностика, 40 минут</a>
+      <a class="btn" href="#zapis">Диагностика бесплатно</a>
     </div>
     <div class="stage" id="stage">
       <i class="ring" id="ring"></i>
